@@ -45,7 +45,7 @@ namespace Simple_Lottery
                     }
                     else
                     {
-                        lblResult.Text = "Try Again!";
+                        lblResult.Text = "Please Try Again!";
                         txtLuckyNumber.Clear();
                         txtLuckyNumber.Focus();
                     }
